@@ -10,7 +10,7 @@ jobs:
         run: echo "Clonning the repo"
 
   build:
-    runs-on:ubtunu-latest
+    runs-on: ubtunu-latest
     steps:
       - name: Build using Docker
         run: echo "Building using Docker"
